@@ -1,0 +1,10 @@
+flask
+flask-sqlalchemy
+flask-cors
+flask-jwt-extended
+scikit-learn
+nltk
+numpy
+pandas
+python-dotenv
+python-dotenv==1.0.1

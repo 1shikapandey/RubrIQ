@@ -1,0 +1,18 @@
+Checking exams in database...
+Total exams found: 4
+- ID: 1, Title: Internet of Things, Created By: teacher1 (ID: 1)
+- ID: 2, Title: Machine Learning, Created By: teacher1 (ID: 1)
+- ID: 3, Title: Fundamentals of Data Structure, Created By: teacher1 (ID: 1)
+- ID: 4, Title: Object Oriented Programming, Created By: teacher1 (ID: 1)
+
+Checking users...
+- ID: 1, Username: teacher1, Role: teacher
+- ID: 2, Username: student1, Role: student
+- ID: 3, Username: teacher2, Role: teacher
+- ID: 4, Username: student2, Role: student
+- ID: 5, Username: teacher3, Role: teacher
+- ID: 6, Username: student3, Role: student
+- ID: 7, Username: teacher_verif, Role: teacher
+- ID: 8, Username: student_verif, Role: student
+- ID: 9, Username: teacher, Role: teacher
+- ID: 10, Username: student, Role: student

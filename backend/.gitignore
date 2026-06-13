@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+instance/
+backend_log.txt
+debug_output.txt
+*.sqlite3
+*.db
+.env
